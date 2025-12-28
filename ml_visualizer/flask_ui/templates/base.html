@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>ML Visualizer</title>
+    <style>
+        body { font-family: Arial; margin: 0; }
+        nav {
+            width: 220px;
+            height: 100vh;
+            background: #111;
+            position: fixed;
+            color: white;
+            padding: 20px;
+        }
+        nav a {
+            color: white;
+            display: block;
+            padding: 10px;
+            text-decoration: none;
+        }
+        nav a:hover {
+            background: #333;
+        }
+        main {
+            margin-left: 240px;
+            padding: 20px;
+        }
+    </style>
+</head>
+<body>
+    <nav>
+        <h3>ML Visualizer</h3>
+        <a href="/">Home</a>
+        <hr>
+        <b>Regression</b>
+        <a href="/app/linear">Linear</a>
+        <a href="/app/polynomial">Polynomial</a>
+        <a href="/app/ridge">Ridge</a>
+        <a href="/app/lasso">Lasso</a>
+        <a href="/app/elasticnet">Elastic Net</a>
+    </nav>
+
+    <main>
+        {% block content %}{% endblock %}
+    </main>
+</body>
+</html>
